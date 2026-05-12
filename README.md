@@ -1,4 +1,4 @@
-# Python Math Blaster: Two Section Timed Reasoning Challenge
+# Python Math Blaster: Two-Section Timed Reasoning Challenge
 
 A timed multiple-choice reasoning game built in Python using Jupyter Notebook. The game combines numerical questions, logical sequence questions, lives, scoring, timing, increasing difficulty and final performance statistics.
 
@@ -55,7 +55,7 @@ Math-Blaster-Python-Game/
 
 1. Open `python_game_math_blaster.ipynb` in Jupyter Notebook.
 2. Run the notebook cells from top to bottom.
-3. Run the final cell:
+3. After the main code has been run, run the game start cell:
 
 ```python
 replay_game()
@@ -161,7 +161,13 @@ The project was developed using staged Git commits:
 3. `Add documentation and final project polish`
    - Added docstrings, testing notes, evaluation, README updates and final clean-up.
 
+4. `Add GitHub repository link to README`
+   - Added the published GitHub repository link to the README file.
+
 ## Repository Link
 
-The GitHub repository link will be added after the repository is published.
+GitHub repository: https://github.com/DaniCreanga/Math-Blaster-Python-Game
 
+## Author
+
+Created by Daniel Creanga as part of a Python game project.
